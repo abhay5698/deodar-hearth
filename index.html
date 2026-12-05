@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deodar Hearth — Artisanal Sourdough &amp; Mountain Caf&eacute; | Dehradun</title>
+  <meta name="description" content="Small-batch 36-hour sourdough, Garhwali millet pastries, seasonal celebration cakes, and estate coffee on Rajpur Road, Dehradun.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Daily Oven Schedule Strip -->
+  <div class="oven-strip" role="region" aria-label="Daily baking schedule">
+    Fresh out of the deck oven: Country Sourdough 8:00 AM <span>&middot;</span> Butter Croissants 8:30 AM <span>&middot;</span> Garhwali Ragi Loaves 11:00 AM
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="Deodar Hearth Home">
+        <span class="wordmark-title">Deodar Hearth</span>
+        <span class="wordmark-sub">Rajpur Road &middot; Dehradun</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#top" class="active">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Daily Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact &amp; Orders</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="tray-btn" id="open-tray-btn" aria-label="Open pre-order tray">
+          <span>Pre-Order Tray</span>
+          <span class="tray-count" id="tray-count">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#top">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#menu">Daily Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact &amp; Orders</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Small-Batch Bakehouse &middot; Est. 2021</span>
+          <h1 class="hero-title">Slow-fermented bread, baked for mountain mornings.</h1>
+          <p class="hero-copy">
+            Every loaf at Deodar Hearth begins with our five-year wild levain, stone-milled Uttarakhand grains, and a quiet 36-hour cold rise before hitting the hearth at dawn on Rajpur Road.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Daily Menu</a>
+            <a href="#contact" class="btn btn-outline">Custom Cake Inquiry</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>36 hrs</strong>
+              <span>Cold fermentation</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Stone-milled flour</span>
+            </div>
+            <div>
+              <strong>Tue&ndash;Sun</strong>
+              <span>7:30 AM &ndash; 7:30 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-frame">
+            <img src="images/hero-bakery.jpg" alt="Freshly baked crusty sourdough loaves, golden butter croissants, and steaming pour-over coffee on a wooden table at Deodar Hearth">
+          </div>
+          <div class="hero-caption-card">
+            <strong>Morning Table, 8:15 AM</strong>
+            <span>Country white sourdough, cultured butter croissants, and Chikmagalur V60 pour-over.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <div class="about-photo-wrap">
+            <img src="images/cafe-interior.jpg" alt="Warm sunlit interior of Deodar Hearth bakery and cafe looking toward misty foothills">
+          </div>
+          <blockquote class="baker-quote">
+            <p>&ldquo;Good bread refuses to be hurried. We give our dough thirty-six hours, a cool Dehradun night, and ingredients you can trace to a hillside farm.&rdquo;</p>
+            <cite>&mdash; Meera Negi, Founder &amp; Head Baker</cite>
+          </blockquote>
+        </div>
+
+        <div class="about-body">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="section-heading">Rooted in Garhwali grain and unhurried craft.</h2>
+          <p>
+            Deodar Hearth opened in late 2021 as a single-deck oven counter in Jakhan, Dehradun. What began as weekend sourdough drops for neighbours soon grew into a sunlit corner caf&eacute; where students, trekkers, and families gather over warm pastries and single-estate coffee.
+          </p>
+          <p>
+            We mill organic sharbati wheat, hill emmer, and Garhwali finger millet (mandua) in small batches each week, pairing them with raw Badrinath forest honey and orchard apples from Harsil. Everything is baked in-house without commercial yeast, improvers, or preservatives.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <h3>Wild Levain</h3>
+              <p>Naturally leavened doughs that develop gentle tang, open crumb, and easy digestibility.</p>
+            </div>
+            <div class="pillar-card">
+              <h3>Local Farms</h3>
+              <p>Direct sourcing from family farms across Tehri, Harsil, and the Doon valley.</p>
+            </div>
+            <div class="pillar-card">
+              <h3>Eggless Daily</h3>
+              <p>Over 90% of our loaves, viennoiserie, and celebration cakes are crafted eggless.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <span class="eyebrow">Baked Fresh Every Morning</span>
+            <h2 class="section-heading">Daily Menu &amp; Seasonal Bakes</h2>
+            <p class="section-lead">
+              Filter by category or dietary preference, then add items to your Pre-Order Tray to reserve loaves before the afternoon sell-out.
+            </p>
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="filter-tabs" id="category-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="tab-btn active" data-category="all">All Bakes</button>
+            <button type="button" class="tab-btn" data-category="breads">Sourdough &amp; Breads</button>
+            <button type="button" class="tab-btn" data-category="viennoiserie">Viennoiserie</button>
+            <button type="button" class="tab-btn" data-category="cakes">Seasonal Cakes</button>
+            <button type="button" class="tab-btn" data-category="coffee">Coffee &amp; Tea</button>
+          </div>
+
+          <div class="dietary-row">
+            <div class="dietary-pills" id="dietary-pills" aria-label="Dietary filters">
+              <span class="dietary-label">Dietary:</span>
+              <button type="button" class="diet-btn active" data-diet="all">All</button>
+              <button type="button" class="diet-btn" data-diet="Eggless">Eggless</button>
+              <button type="button" class="diet-btn" data-diet="Vegan">Vegan</button>
+              <button type="button" class="diet-btn" data-diet="Wholegrain">Wholegrain</button>
+            </div>
+            <span class="menu-count" id="menu-count">Showing 14 of 14 fresh bakes</span>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Populated dynamically by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <span class="eyebrow">Inside the Bakehouse</span>
+        <h2 class="section-heading">A quiet look at our mornings.</h2>
+        <p class="section-lead">
+          Click any photograph to view full screen. From first steam off the deck oven to afternoon celebration cakes, every batch is shaped by hand.
+        </p>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-card" data-gallery-index="0">
+            <img src="images/hero-bakery.jpg" alt="Freshly baked country sourdough and butter croissants">
+            <div class="gallery-card-caption">
+              <strong>The 8:00 AM Deck Oven Batch</strong>
+              <span>Country sourdough, croissants &amp; V60 coffee</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-gallery-index="1">
+            <img src="images/cafe-interior.jpg" alt="Sunlit wooden bakery interior facing green hills">
+            <div class="gallery-card-caption">
+              <strong>Mornings Facing the Foothills</strong>
+              <span>Warm plaster walls and sunlit oak bread shelves</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-gallery-index="2">
+            <img src="images/patisserie-spread.jpg" alt="Cardamom honey pistachio cake, pain au chocolat, and millet scones">
+            <div class="gallery-card-caption">
+              <strong>Small-Batch Patisserie</strong>
+              <span>Pistachio rose honey cake &amp; millet scones</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <span class="eyebrow">Neighbourhood Voices</span>
+        <h2 class="section-heading">What Dehradun regulars say.</h2>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p>&ldquo;The Garhwali ragi and walnut boule has completely replaced supermarket bread in our home. The crust stays crisp even the next morning.&rdquo;</p>
+            <div class="review-author">
+              <strong>Ananya Rawat</strong>
+              <span>Vasant Vihar, Dehradun</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p>&ldquo;Ordered the eggless pistachio rose honey cake for my parents&rsquo; anniversary. Light, aromatic, and not overly sweet&mdash;everyone asked where it was from.&rdquo;</p>
+            <div class="review-author">
+              <strong>Rohan Malhotra</strong>
+              <span>Jakhan, Rajpur Road</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p>&ldquo;My favourite quiet spot before clinic hours. A cinnamon jaggery cortado and a warm cardamom bun while looking out at the misty hills is unbeatable.&rdquo;</p>
+            <div class="review-author">
+              <strong>Dr. Kavita Joshi</strong>
+              <span>Dalanwala, Dehradun</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Custom Orders Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Visit or Pre-Order</span>
+          <h2 class="section-heading">Reserve a loaf or plan a custom cake.</h2>
+          <p class="section-lead">
+            Drop by our Rajpur Road caf&eacute; for morning coffee, or send us an inquiry for same-week loaf reservations, custom celebration cakes, and small gathering boxes.
+          </p>
+
+          <ul class="info-list">
+            <li>
+              <strong>Address</strong>
+              <span>142 Rajpur Road, Near Pacific Hills, Jakhan, Dehradun, Uttarakhand 248001</span>
+            </li>
+            <li>
+              <strong>Opening Hours</strong>
+              <span>Tuesday &ndash; Sunday: 7:30 AM &ndash; 7:30 PM (Closed Mondays)</span>
+            </li>
+            <li>
+              <strong>Phone &amp; WhatsApp Desk</strong>
+              <span>+91 135 273 4812</span>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <span>hello@deodarhearth.in</span>
+            </li>
+          </ul>
+
+          <div class="notice-box">
+            <strong>Custom Celebration Cakes:</strong> Please place whole-cake inquiries at least <strong>48 hours in advance</strong> so we can slow-roast nuts, steep spices, and bake to order.
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Send an Order or Inquiry</h3>
+          <p class="form-sub">Have items in your Pre-Order Tray? Use &ldquo;Send to Inquiry Form&rdquo; inside the tray to auto-fill your list.</p>
+
+          <form id="inquiry-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="cust-name">Full Name *</label>
+                <input type="text" id="cust-name" name="name" placeholder="e.g., Priya Sharma" required>
+                <span class="field-error" id="err-name"></span>
+              </div>
+
+              <div class="field">
+                <label for="cust-email">Email Address *</label>
+                <input type="email" id="cust-email" name="email" placeholder="you@example.com" required>
+                <span class="field-error" id="err-email"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="cust-phone">Phone Number</label>
+                <input type="tel" id="cust-phone" name="phone" placeholder="+91 98765 43210">
+                <span class="field-error" id="err-phone"></span>
+              </div>
+
+              <div class="field">
+                <label for="pickup-date">Preferred Pickup Date</label>
+                <input type="date" id="pickup-date" name="date">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inquiry-type">Inquiry Type</label>
+              <select id="inquiry-type" name="type">
+                <option value="Pre-Order Pickup">Pre-Order Pickup</option>
+                <option value="Custom Celebration Cake">Custom Celebration Cake</option>
+                <option value="Cafe Catering / Bulk Order">Caf&eacute; Catering / Bulk Order</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="cust-message">Order Details or Message *</label>
+              <textarea id="cust-message" name="message" rows="4" placeholder="Tell us which loaves, pastries, or cake flavours you have in mind..." required></textarea>
+              <span class="field-error" id="err-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+
+            <div class="form-success" id="form-success" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-wordmark">Deodar Hearth</div>
+          <p style="margin: 0.35rem 0 0; font-size: 0.88rem; max-width: 36ch;">
+            Artisanal sourdough bakery &amp; mountain caf&eacute; on Rajpur Road, Dehradun. Baked slowly from wild levain and Uttarakhand grains.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#menu">Daily Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Deodar Hearth Bakehouse, Dehradun. All rights reserved.</span>
+        <span>Open Tue&ndash;Sun, 7:30 AM &ndash; 7:30 PM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Pre-Order Tray Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="tray-drawer" id="tray-drawer" aria-label="Pre-order tray" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Pre-Order Tray</h3>
+      <button type="button" class="icon-close" id="close-tray-btn" aria-label="Close tray">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="tray-total-row">
+        <span>Estimated Subtotal</span>
+        <span id="tray-total">&#8377;0</span>
+      </div>
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-primary" id="transfer-tray-btn" disabled>Send to Inquiry Form</button>
+        <button type="button" class="btn btn-outline" id="clear-tray-btn" disabled>Clear Tray</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="images/hero-bakery.jpg" alt="">
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lightbox-title" style="display: block; font-family: var(--font-serif); font-size: 1.25rem;"></strong>
+          <span id="lightbox-caption" style="font-size: 0.85rem; color: var(--ink-muted);"></span>
+        </div>
+        <div style="display: flex; gap: 0.5rem; align-items: center;">
+          <button type="button" class="btn btn-outline" id="lightbox-prev" style="padding: 0.45rem 0.9rem;">Prev</button>
+          <button type="button" class="btn btn-outline" id="lightbox-next" style="padding: 0.45rem 0.9rem;">Next</button>
+          <button type="button" class="icon-close" id="lightbox-close" aria-label="Close photo preview">&times;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
